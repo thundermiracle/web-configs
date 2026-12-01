@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "@babel/core": "^7.24.5",
-    "@babel/eslint-parser": "^7.29.9",
+    "@babel/eslint-parser": "^7.29.13",
     "@babel/eslint-plugin": "^7.29.7",
     "@graphql-eslint/eslint-plugin": "^3.20.1",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
